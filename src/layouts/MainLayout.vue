@@ -3,22 +3,11 @@
     <q-header class="bg-white text-dark">
       <q-toolbar class="q-px-md">
         <q-toolbar-title class="row items-center q-gutter-sm">
-          <q-avatar
-            size="30px"
-            color="primary"
-            text-color="white"
-            icon="gavel"
-          />
-          <span class="text-weight-bold">LegalAssistant</span>
+          <q-avatar size="30px" color="primary" text-color="white" icon="gavel" />
+          <span class="text-weight-bold">LegalAssistantt</span>
         </q-toolbar-title>
 
-        <q-btn
-          flat
-          round
-          dense
-          color="grey-8"
-          icon="account_circle"
-        >
+        <q-btn flat round dense color="grey-8" icon="account_circle">
           <q-tooltip>Lawyer account</q-tooltip>
         </q-btn>
       </q-toolbar>
